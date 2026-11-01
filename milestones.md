@@ -113,6 +113,14 @@ Wichtigste Lernerfahrung:
 * falsches Repository wurde vor Änderungen erkannt
 * Human Entry Point und Langdokumentation erfüllen unterschiedliche Rollen
 
+## M4.2 – AO-Sicherheitsroadmap dokumentiert
+
+Status: erledigt
+
+Ergebnis:
+
+* Status, nächste Schritte und offene Sicherheitsrisiken sind in `docs/ao-security-roadmap.md` dokumentiert.
+
 ## M5 – Erste veröffentlichbare Version
 
 Status: offen
